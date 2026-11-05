@@ -79,21 +79,6 @@ h1.hero-title {
     width: 100%;
 }
 
-.footer-projects {
-    margin-top: 8px;
-}
-
-.footer-link {
-    color: var(--accent-neon);
-    font-weight: 600;
-    transition: opacity 0.2s ease, text-shadow 0.2s ease;
-}
-
-.footer-link:hover {
-    opacity: 0.9;
-    text-shadow: 0 0 8px rgba(102, 252, 241, 0.6);
-}
-
 @media (max-width: 768px) {
     .hero-title {
         font-size: 3rem;
